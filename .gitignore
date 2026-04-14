@@ -1,0 +1,20 @@
+# Environment config with secrets
+config.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Downloaded reports and output
+*.csv
+*.csv.gz
+*.zip
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
